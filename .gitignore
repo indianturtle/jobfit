@@ -61,4 +61,6 @@ nunit-*.xml
 .vs/
 .idea/
 *.user
-CLAUDE.local.md
+
+# Private notes and plans (never commit)
+*.local.md

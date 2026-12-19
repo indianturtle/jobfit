@@ -55,3 +55,9 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# macOS and editors
+.DS_Store
+.vs/
+.idea/
+*.user

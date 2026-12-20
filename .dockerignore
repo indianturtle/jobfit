@@ -1,0 +1,19 @@
+# Build output (any folder depth)
+**/bin/
+**/obj/
+
+# Git and editor folders
+.git/
+.vs/
+.vscode/
+.idea/
+**/.DS_Store
+
+# Private notes and secrets
+*.local.md
+.env
+
+# Frontend build output (phase 5)
+web/node_modules/
+web/.next/
+web/out/

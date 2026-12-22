@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/JobFit.Api/JobFit.Api.csproj" />
+    <Project Path="src/JobFit.Migrations/JobFit.Migrations.csproj" />
   </Folder>
 </Solution>
